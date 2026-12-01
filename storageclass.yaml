@@ -1,6 +1,5 @@
 apiVersion: storage.k8s.io/v1 
 kind: StorageClass
-namespace: roboshop-version2
 metadata:
   name: ebs-sc 
 provisioner: ebs.csi.aws.com
