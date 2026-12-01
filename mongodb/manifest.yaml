@@ -67,22 +67,21 @@ spec:
       project: roboshop
       tier: db
       component: mongodb
-    spec:
-      template:
-        metadata:
-          labels:
-            project: roboshop
-            tier: db
-            component: mongodb
-        spec:
-          containers:
+    template:
+      metadata:
+        labels:
+          project: roboshop
+          tier: db
+          component: mongodb
+      spec:
+        containers:
+        - name: mongodb
+          image: joindevops/mongodb:4.0.0
+          ports:
+          - containerPort: 27017
+          volumeMounts:
           - name: mongodb
-            image: joindevops/mongodb:4.0.0
-            ports:
-            - containerPort: 27017
-            volumeMounts:
-            - name: mongodb
-              mountPath: /data/db
+            mountPath: /data/db
 
 
 
