@@ -76,7 +76,7 @@ spec:
       accessModes:
       - ReadWriteOnce
       resources:
-        resources:
+        requests:
           storage: 10Gi
       storageClassName: ebs-sc
 
