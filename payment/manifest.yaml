@@ -19,21 +19,21 @@ metadata:
   namespace: roboshop-version2
   labels:
     project: roboshop
-    tier: backend
+    tier: payment
     component: payment
 spec:
   replicas: 1
   selector:
     matchLabels:
       project: roboshop
-      tier: backend
+      tier: payment
       component: payment
   # Pod
   template:
     metadata:
       labels:
         project: roboshop
-        tier: backend
+        tier: payment
         component: payment
     spec:
       containers:
@@ -70,12 +70,12 @@ metadata:
   namespace: roboshop-version2
   labels:
     project: roboshop
-    tier: backend
+    tier: payment
     component: payment
 spec:
   selector:
     project: roboshop
-    tier: backend
+    tier: payment
     component: payment
   ports:
     - protocol: TCP
