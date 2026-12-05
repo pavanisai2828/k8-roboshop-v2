@@ -2,7 +2,7 @@ apiVersion: v1
 kind: ConfigMap
 metadata:
   name: payment
-  namespace: roboshop-version2
+  namespace: roboshop-version2-version2
 data:
   CART_HOST: "cart"
   CART_PORT: "8080"
@@ -16,7 +16,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: payment
-  namespace: roboshop-version2
+  namespace: roboshop-version2-version2
   labels:
     project: roboshop
     tier: payment
@@ -67,7 +67,7 @@ apiVersion: v1
 kind: Service
 metadata:
   name: payment
-  namespace: roboshop-version2
+  namespace: roboshop-version2-version2
   labels:
     project: roboshop
     tier: payment
@@ -86,7 +86,7 @@ apiVersion: autoscaling/v2
 kind: HorizontalPodAutoscaler
 metadata:
   name: payment
-  namespace: roboshop-version2
+  namespace: roboshop-version2-version2
   labels:
     project: payment
     tier: payment
