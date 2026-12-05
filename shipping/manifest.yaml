@@ -60,7 +60,7 @@ apiVersion: autoscaling/v2
 kind: HorizontalPodAutoscaler
 metadata:
   name: shipping
-  namespace: roboshop-version2-version2
+  namespace: roboshop-version2
   labels:
     project: shipping
     tier: shipping
