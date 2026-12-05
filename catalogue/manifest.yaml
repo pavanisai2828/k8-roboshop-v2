@@ -37,7 +37,7 @@ spec:
         - containerPort: 8080
         envFrom:
         - configMapRef:
-          name: catalogue
+            name: catalogue
         resources:
           requests:
             cpu: 100m
@@ -51,7 +51,7 @@ kind: Service
 metadata:
   name: catalogue
   namespace: roboshop-version2
-  lables:
+  labels:
     project: roboshop
     tier: catalogue
     component: catalogue
@@ -68,7 +68,7 @@ spec:
 
 ---
 apiVersion: autoscaling/v2
-kind: HorizontalPodAutoScaler
+kind: HorizontalPodAutoscaler
 metadata:
   name: catalogue
   namespace: roboshop-version2
