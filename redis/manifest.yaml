@@ -56,7 +56,7 @@ spec:
   template:
     metadata:
       name: redis
-      lables:
+      labels:
         project: roboshop
         tier: db
         component: redis
