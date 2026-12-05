@@ -21,13 +21,14 @@ spec:
 apiVersion: v1
 kind: Service
 metadata:
-  name: redis-headless
+  name: redis
   namespace: roboshop-version2
   labels:
     project: roboshop
     tier: db
     component: redis
 spec:
+  clusterIP: None
   selector:
     project: roboshop
     tier: db
@@ -41,6 +42,7 @@ apiVersion: apps/v1
 kind: StatefulSet
 metadata:
   name: redis
+  namespace: redis
   labels:
     project: roboshop
     tier: db
