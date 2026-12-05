@@ -9,8 +9,8 @@ data:
   payment_HOST: "payment"
   payment_PORT: "8080"
   AMQP_HOST: "rabbitmq"
-  AMQP_payment: cm9ib3Nob3AK
-  AMQP_PASS: cm9ib3Nob3AxMjMK
+  AMQP_payment: roboshop
+  AMQP_PASS: roboshop123
 ---
 apiVersion: apps/v1
 kind: Deployment
